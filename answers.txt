@@ -1,0 +1,7 @@
+Task 1: POST/ register - 201 Created
+Task 2: POST/ login - 200 OK
+Task 3: sub = andile1, auth = ROLE_USER
+Task 4: POST/ sneakers No Auth - 201 Created, SneakerId 1. Problem: anyone can add a sneaker without logging in
+Task 5: Added @PreAuthorize to SneakerController and BrandController
+Task 6: POST/ sneakers No Auth- 401 Unauthorized. No token means not logged in
+Task 7: POST/ sneakers with USER token- 403 Forbidden. 401 = no login, 403 = logged in but wrong role
